@@ -1,0 +1,5 @@
+requests>=2.0.0
+matplotlib>=3.0.0
+# Optional (for GUI/plotting) - included if you want charts: matplotlib
+# PySerial is used in other components, add if needed:
+# pyserial>=3.5
